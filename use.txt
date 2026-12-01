@@ -1,0 +1,85 @@
+4. Structure de la table MySQL
+Pour que la connexion fonctionne, voici la table users correspondante.
+CREATE TABLE users (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+
+    email VARCHAR(254) NOT NULL UNIQUE,
+
+    password_hash VARCHAR(255) NOT NULL,
+
+    actif TINYINT(1) NOT NULL DEFAULT 1,
+
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB
+  DEFAULT CHARSET=utf8mb4
+  COLLATE=utf8mb4_unicode_ci;
+
+
+Création d'un utilisateur
+Il ne faut jamais enregistrer le mot de passe en clair.
+
+Pour générer un hash PHP :
+<?php
+
+echo password_hash(
+    'MonMotDePasseFort!',
+    PASSWORD_DEFAULT
+);
+
+
+Tu récupères le résultat affiché et tu l'insères dans password_hash :
+INSERT INTO users (
+    email,
+    password_hash,
+    actif
+)
+VALUES (
+    'herve@example.fr',
+    'HASH_GENERE_PAR_PHP',
+    1
+);
+
+
+5. Protection des pages après connexion
+Dans les pages protégées, par exemple index.php, ajoute en début de fichier :
+<?php
+declare(strict_types=1);
+
+session_start();
+
+if (empty($_SESSION['user_id'])) {
+    header('Location: login.php');
+    exit;
+}
+?>
+
+
+
+
+
+6. Points importants pour la sécurité sur LWS
+- Utilise exclusivement HTTPS.
+- Ne place jamais bdd.php dans un dossier accessible en téléchargement.
+- Limite les droits de l'utilisateur MySQL à la base concernée.
+- Utilise un véritable mécanisme de limitation des tentatives côté serveur (IP + compte, idéalement stockage MySQL), car le blocage par session présenté ici est seulement une protection complémentaire.
+- Pour la connexion MySQL distante, configure également le chiffrement TLS si ton serveur MySQL le permet.
+- Ne conserve pas les mots de passe MySQL dans un dépôt Git public.
+Attention : le code est une bonne base sécurisée, mais le dispositif anti-brute-force doit être renforcé avant une mise en production exposée à Internet.
+Organisation finale
+MonProjet/
+
+bdd.php
+
+login.php
+
+login.css
+
+index.php
+
+logout.php
+
+
+
+Le formulaire est prêt à être utilisé avec une base MySQL distante.
+
+Une amélioration particulièrement intéressante pour ton environnement PHP : je peux également te proposer une version avec affichage de ton logo, fond photographique, animation subtile, connexion AJAX sans rechargement et intégration de ton système myFetchSecure / CSRF existant.

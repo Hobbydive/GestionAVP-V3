@@ -1,0 +1,112 @@
+.lni-fic-cadre {
+    position: absolute;
+    padding: 20px;
+    border: 1px #027dcf solid;
+    border-radius: 10px;
+    width: 700px;
+    min-width: 570px;
+    height: 550px;
+    display: block;
+    background-color: #549ac9;
+    top: 140px;
+    left: 90px;
+    z-index: 1;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4); 
+}
+
+.lni-titre {
+    position: absolute;
+    font-weight: bold;
+    font-size: x-large;
+    left: 30px;
+    top: 20px;
+    color: black;
+}
+
+.lni-legend_addniveaux {
+    position: absolute;
+    left: 30px;
+    top: 70px;
+    width: 550px;
+    height: 80px;
+    color: black;
+}
+
+.lni-nom {
+    position: absolute;
+    left: 25px;
+    top: 9px;
+}
+
+.lni-addniveaux {
+    position: absolute;
+    left: 95px;
+    top: 9px;
+    width: 230px;
+    color: black;
+}
+
+.lni-pos {
+    position: absolute;
+    left: 345px;
+    top: 9px;
+}
+
+.lni-posniveaux {
+    position: absolute;
+    left: 410px;
+    top: 9px;
+    width: 40px;
+    color: black;
+}
+
+.lni-btnaddniveaux {
+    position: absolute;
+    left: 480px;
+    top: 9px;
+    width: 80px;
+    color: black;
+}
+
+.lni-bip {
+    position: absolute;
+    left: 25px;
+    top: 50px;
+}
+
+.lni-chkbip {
+    position: absolute;
+    left: 95px;
+    top: 50px;
+}
+
+.lni-ens {
+    position: absolute;
+    left: 345px;
+    top: 45px;
+}
+
+.lni-chkens {
+    position: absolute;
+    left: 418px;
+    top: 45px;
+}
+
+.lni-btnclose {
+    position: absolute;
+    left: 130px;
+    top: 690px;
+    z-index: 10;
+}
+.lni-biplaceur {
+    position: absolute;
+    left:230px;
+    top: 172px;
+    font-size: xx-small;
+}
+.lni-enseignant {
+    position: absolute;
+    left: 270px;
+    top: 172px;
+    font-size: xx-small;
+}

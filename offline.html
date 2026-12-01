@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Hors connexion</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px 20px;
+            background: #f1f5f9;
+            color: #334155;
+        }
+
+        .offline {
+            max-width: 400px;
+            margin: 80px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 10px;
+            background: #2563eb;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="offline">
+
+    <h1>Connexion indisponible</h1>
+
+    <p>Tu n'es actuellement pas connecté à Internet.</p>
+
+    <button onclick="location.reload()">
+        Réessayer
+    </button>
+
+</div>
+
+</body>
+</html>

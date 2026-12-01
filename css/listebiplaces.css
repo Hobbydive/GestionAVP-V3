@@ -1,0 +1,72 @@
+.lbi-fic-cadre {
+    position: absolute;
+    padding: 20px;
+    border: 1px #027dcf solid;
+    border-radius: 10px;
+    width: 600px;
+    min-width: 570px;
+    height: 570px;
+    display: block;
+    background-color: #549ac9;
+    top: 120px;
+    left: 40px;
+    z-index: 1;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.lbi-legend_licences {
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    width: 590px;
+    height: 60px;
+    color: black;
+}
+
+.lbi-datedu {
+    position: absolute;
+    left: 180px;
+    top: 10px;
+}
+
+.lbi-label_datedu {
+    position: absolute;
+    left: 100px;
+    top: 10px;
+    z-index: 5;
+}
+
+.lbi-dateau {
+    position: absolute;
+    left: 365px;
+    top: 10px;
+}
+
+.lbi-label_dateau {
+    position: absolute;
+    left: 345px;
+    top: 10px;
+}
+
+.lbi-Tablolistes {
+    position: absolute;
+    top: 105px;
+    left: 12px;
+    height: 450px;
+    width: 616px;
+    border: 1px solid black;
+    background-color: rgb(228, 218, 218);
+    overflow-y: auto;
+    /* overflow: scroll; */
+  }
+
+.lbi-ligne:hover {
+    cursor: pointer;
+}
+
+.lbi-btnclose {
+    position: absolute;
+    top: 690px;
+    left: 55px;
+    z-index: 10;
+}

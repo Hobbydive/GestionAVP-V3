@@ -1,0 +1,130 @@
+.cadreOutilsTarifs {
+        position: absolute;
+        padding: 20px;
+        border: 1px #027dcf solid;
+        border-radius: 10px;
+        width: 400px;
+        height: 450px;
+        display: block;
+        background-color: #549ac9; 
+        top: 140px;
+        left: 90px;
+        z-index: 1;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.4);      
+}
+
+.ota-lbtitre {
+    position: absolute;
+    font-weight: bold;
+    font-size: x-large;
+    left: 30px;
+    top: 20px;
+    color: black;
+}
+
+.ota-ligne1 {
+  position: absolute;
+  top: 100px;
+  left: 0px;
+  color: black;
+  z-index: 20;
+}
+
+.ota-ligne2 {
+  position: absolute;
+  top: 140px;
+  left: 0px;
+  color: black;
+  z-index: 20;
+}
+
+.ota-ligne3 {
+  position: absolute;
+  top: 180px;
+  left: 0px;
+  color: black;
+  z-index: 20;
+}
+
+.ota-ligne4 {
+  position: absolute;
+  top: 220px;
+  left: 0px;
+  color: black;
+  z-index: 20;
+}
+
+.ota-ligne5 {
+  position: absolute;
+  top: 260px;
+  left: 0px;
+  color: black;
+  z-index: 20;
+}
+
+.ota-ligne6 {
+  position: absolute;
+  top: 300px;
+  left: 0px;
+  color: black;
+  z-index: 20;
+}
+
+.ota-ligne7 {
+  position: absolute;
+  top: 340px;
+  left: 0px;
+  color: black;
+  z-index: 20;
+}
+
+.ota-pos01 {
+  position: absolute;
+  left: 230px;
+  width: 90px;
+}
+
+.ota-pos1 {
+  position: absolute;
+  left: 70px;
+  width: 200px;
+}
+
+.ota-pos2 {
+  position: absolute;
+  left: 140px;
+  width: 60px;
+}
+
+.ota-pos3 {
+  position: absolute;
+  left: 240px;
+}
+
+.ota-pos4 {
+  position: absolute;
+  left: 280px;
+  width: 60px;
+}
+
+.ota-pos5 {
+  position: absolute;
+  left: 355px;
+  width: 60px;
+}
+
+.ota-Fipos1 {
+  position: absolute;
+  left: 240px;
+  top: 420px;
+  width: 150px;
+  z-index: 20;
+}
+
+.ota-btnclose {
+  position: absolute;
+  left: 20px;
+  top: 420px;
+  width: 100px;
+  z-index: 20;
+}

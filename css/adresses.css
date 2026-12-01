@@ -1,0 +1,25 @@
+.Tablocpvilles {
+    position: absolute;
+    left: 385px;
+    top: 265px;  
+    /* //265 */
+    border: 1px black solid;
+    width: 191px;
+    height: 180px;
+    z-index: 25;
+    background-color: rgb(228, 218, 218);
+    overflow: scroll;
+}
+
+.listeville {
+    position: absolute;
+    color: black;
+    left: 30px;
+}
+
+.chkligneville {
+    position: absolute;
+    height: 8px;
+    width: 22px;
+
+}

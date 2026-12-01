@@ -1,0 +1,84 @@
+.lbe-fic-cadre {
+    position: absolute;
+    padding: 20px;
+    border: 1px black solid;
+    border-radius: 10px;
+    width: 600px;
+    min-width: 570px;
+    height: 570px;
+    display: block;
+    background-color: #549ac9;
+    top: 120px;
+    left: 20px;
+    z-index: 1;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.lbe-Entlnom {
+    position: fixed; 
+    color: white;
+    left: 34px;
+    top: 188px;
+    width: 249px;
+    height: 20px;
+    border: 1px black solid;
+    background-color: #0564a3;
+    z-index: 5;
+}
+
+.lbe-Entl2 {
+    position: fixed; 
+    color: white;
+    left: 286px;
+    top: 188px;
+    width: 150px;
+    height: 20px;
+    border: 1px black solid;
+    background-color: #0564a3;
+    z-index: 5;
+}
+
+.lbe-Entl3 {
+    position: fixed; 
+    color: white;
+    left: 439px;
+    top: 188px;
+    width: 203px;
+    height: 20px;
+    border: 1px black solid;
+    background-color: #0564a3;
+    z-index: 5;
+}
+
+
+.lbe-labeltitre {
+    position: absolute;
+    left: 40px;
+    top: 20px;
+    font-size: x-large;
+    font-weight: bold;
+    color: black;
+}
+
+.lbe-Tablolistes {
+    position: absolute;
+    top: 88px;
+    left: 13px;
+    height: 470px;
+    width: 610px;
+    border: 1px solid black;
+    background-color: rgb(228, 218, 218);
+    overflow-y: auto;
+    color: black;
+  }
+
+.lbe-ligne:hover {
+    cursor:zoom-in;
+}
+
+.lbe-btnclose {
+    position: absolute;
+    top: 690px;
+    left: 40px;
+    z-index: 10;
+}

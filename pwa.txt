@@ -1,0 +1,312 @@
+-----------------------------------------------------------------------------------------
+1 - Structure des fichiers
+
+/
+├── index.php
+├── manifest.json
+├── sw.js
+├── offline.html
+├── includes/
+│   └── pwa.php
+├── css/
+│   └── pwa.css
+└── images/
+    └── pwa/
+        ├── icon-192.png
+        ├── icon-512.png
+        └── icon-maskable-512.png
+
+-----------------------------------------------------------------------------------------
+2 - Manifest – manifest.json
+
+{
+    "id": "/",
+    "name": "Mon application",
+    "short_name": "MonApp",
+    "description": "Application web personnelle",
+    "lang": "fr-FR",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#ffffff",
+    "theme_color": "#2563eb",
+    "icons": [
+        {
+            "src": "/images/pwa/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/images/pwa/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "/images/pwa/icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
+
+-----------------------------------------------------------------------------------------
+3 - Inclusion HTML – includes/pwa.php
+
+<?php
+?>
+
+<link rel="manifest" href="/manifest.json">
+
+<meta name="theme-color" content="#2563eb">
+
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<link rel="apple-touch-icon" href="/images/pwa/icon-192.png">
+
+<script>
+if ('serviceWorker' in navigator) {
+
+    window.addEventListener('load', () => {
+
+        navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+                console.log('PWA enregistrée :', registration.scope);
+            })
+            .catch(error => {
+                console.error('Erreur PWA :', error);
+            });
+
+    });
+
+}
+</script>
+
+-----------------------------------------------------------------------------------------
+4  - À intégrer dans le head de tes pages :
+
+<?php include $_SERVER['DOCUMENT_ROOT'] . '/includes/pwa.php'; ?>
+
+Service Worker – sw.js
+
+const CACHE_NAME = 'monapp-v1';
+
+const CACHE_STATIC = [
+    '/offline.html',
+    '/css/menu.css',
+    '/js/menu.js',
+    '/images/pwa/icon-192.png',
+    '/images/pwa/icon-512.png'
+];
+
+// Installation
+self.addEventListener('install', event => {
+
+    event.waitUntil(
+        caches.open(CACHE_NAME)
+            .then(cache => cache.addAll(CACHE_STATIC))
+    );
+
+    self.skipWaiting();
+});
+
+// Activation
+self.addEventListener('activate', event => {
+
+    event.waitUntil(
+        caches.keys().then(keys => {
+
+            return Promise.all(
+                keys
+                    .filter(key => key !== CACHE_NAME)
+                    .map(key => caches.delete(key))
+            );
+
+        })
+    );
+
+    self.clients.claim();
+});
+
+// Navigation : réseau prioritaire
+self.addEventListener('fetch', event => {
+
+    const request = event.request;
+
+    // Seulement les navigations GET
+    if (
+        request.method !== 'GET' ||
+        request.mode !== 'navigate'
+    ) {
+        return;
+    }
+
+    event.respondWith(
+        fetch(request).catch(() => {
+
+            return caches.match('/offline.html');
+
+        })
+    );
+
+});
+
+-----------------------------------------------------------------------------------------
+5 - Page hors connexion – offline.html
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Hors connexion</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px 20px;
+            background: #f1f5f9;
+            color: #334155;
+        }
+
+        .offline {
+            max-width: 400px;
+            margin: 80px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 10px;
+            background: #2563eb;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="offline">
+
+    <h1>Connexion indisponible</h1>
+
+    <p>Tu n'es actuellement pas connecté à Internet.</p>
+
+    <button onclick="location.reload()">
+        Réessayer
+    </button>
+
+</div>
+
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------
+6 - Création des icônes PWA
+
+Trois fichiers PNG nécessaires :
+- icon-192.png
+- icon-512.png
+- icon-maskable-512.png
+
+
+Tu peux utiliser ton logo actuel comme source et générer les trois tailles.
+7. Installation sur les appareils
+- Windows / Chrome / Edge : bouton d'installation dans la barre d'adresse.
+- Android : menu du navigateur → Installer l'application.
+- iPhone : Safari → Partager → Sur l'écran d'accueil.
+Attention : une PWA nécessite normalement HTTPS, sauf sur localhost.
+
+-----------------------------------------------------------------------------------------
+Mon conseil pour ta base commune
+Pour tes applications PHP, je prévoirais un fichier config/pwa.php permettant de personnaliser :
+- nom de l'application ;
+- logo ;
+- couleur principale ;
+- version du cache ;
+- URL de démarrage ;
+- nom court.
+Ainsi, tu pourras réutiliser le même système PWA dans toutes tes applications sans recopier 
+les fichiers.
+
+Point important : pour les pages authentifiées, il faut éviter le cache des réponses PHP 
+contenant des données personnelles. Le service worker ci-dessus laisse les requêtes PHP normales 
+passer par le réseau.
+
+------------------------------------------------------------------------------------------
+2. Génération dynamique – manifest.php
+À la racine de ton application :
+
+<?php
+
+$config = require __DIR__ . '/admin/pwaconfig.php';
+
+header('Content-Type: application/manifest+json; charset=utf-8');
+header('Cache-Control: no-cache');
+
+$manifest = [
+
+    'id'             => $config['url'],
+    'name'           => $config['nom'],
+    'short_name'     => $config['nom_court'],
+    'description'     => $config['description'],
+
+    'lang'           => 'fr-FR',
+    'start_url'      => $config['url'],
+    'scope'          => $config['url'],
+    'display'        => 'standalone',
+
+    'background_color' => $config['fond'],
+    'theme_color'      => $config['couleur'],
+
+    'icons' => [
+
+        [
+            'src'   => $config['icone_192'],
+            'sizes' => '192x192',
+            'type'  => 'image/png'
+        ],
+
+        [
+            'src'   => $config['icone_512'],
+            'sizes' => '512x512',
+            'type'  => 'image/png'
+        ],
+
+        [
+            'src'     => $config['icone_mask'],
+            'sizes'   => '512x512',
+            'type'    => 'image/png',
+            'purpose' => 'maskable'
+        ]
+
+    ]
+
+];
+
+echo json_encode(
+    $manifest,
+    JSON_UNESCAPED_UNICODE |
+    JSON_UNESCAPED_SLASHES |
+    JSON_PRETTY_PRINT
+);
+
+-----------------------------------------------------------------------------------------------
+3. Inclusion dans le HTML
+Dans ton fichier includes/pwa.php, tu remplaces :
+<link rel="manifest" href="/manifest.json">
+
+
+par :
+<link rel="manifest" href="/manifest.php">

@@ -1,0 +1,136 @@
+async function newLieu() {
+
+    const adresse = {
+        nom: document.getElementById('nom').value.trim(),
+        etage: document.getElementById('etage').value.trim(),
+        localisation: document.getElementById('localisation').value.trim(),
+        type: document.getElementById('type').value.trim(),
+        adid: document.getElementById('adid').textContent.trim()
+    };
+
+    /* =====================================================
+       VERIFICATION
+       ===================================================== */
+
+    if (!adresse.etage || !adresse.type) {
+
+        alert(
+            'Veuillez renseigner l\'étage et le type.'
+        );
+
+        return;
+    }
+
+    if (!adresse.adid || adresse.adid === "-1") {
+
+        alert(
+            'Veuillez sélectionner une adresse.'
+        );
+
+        return;
+    }
+
+
+    try {
+
+        /* =================================================
+           APPEL API
+           ================================================= */
+
+        const response = await fetch(
+            '/apis/apilieux.php?id=new',
+            {
+                method: 'POST',
+
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+
+                body: JSON.stringify(adresse)
+            }
+        );
+
+
+        /* =================================================
+           LECTURE DE LA REPONSE
+           ================================================= */
+
+        const texte = await response.text();
+// alert(texte);
+        console.log('REPONSE API :');
+        /* =================================================
+           CONVERSION JSON
+           ================================================= */
+
+            resultat = JSON.parse(texte);
+
+        /* =================================================
+           ADRESSE DEJA EXISTANTE
+           ================================================= */
+
+        if (resultat.exists === true) {
+
+            alert(
+                "Ce lieu existe déjà.\n\n" +
+                "ID : " + resultat.id
+            );
+
+            return;
+        }
+
+
+        /* =================================================
+           ERREUR API
+           ================================================= */
+
+        if (!response.ok || resultat.error) {
+
+            throw new Error(
+                resultat.error ||
+                "Erreur lors de l'enregistrement"
+            );
+        }
+
+
+        /* =================================================
+           SUCCES
+           ================================================= */
+
+        console.log(
+            "Lieu enregistré :",
+            resultat
+        );
+
+
+        /* Effacement du formulaire */
+
+        document.getElementById('nom').value = '';
+        document.getElementById('etage').value = '';
+        document.getElementById('localisation').value = '';
+        document.getElementById('type').value = '';
+
+        alert(
+            resultat.message ||
+            'Lieu enregistré'
+        );
+
+
+        /* =================================================
+           RECHARGEMENT DU TABLEAU
+           ================================================= */
+
+     window.location.reload();
+
+
+    } catch (error) {
+
+        console.error(
+            'Erreur :',
+            error
+        );
+
+        alert(
+            error.message
+        );
+    }
+}

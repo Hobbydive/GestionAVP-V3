@@ -1,0 +1,117 @@
+.sta-Cadre {
+    position: absolute;
+    padding: 20px;
+    border: 1px #027dcf solid;
+    border-radius: 10px;
+    width: 1000px;
+    height: 580px;
+    display: block;
+    background-color: #549ac9;
+    top: 115px;
+    left: 90px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    /* z-index: 1; */
+}
+
+.sta-titre {
+    position: absolute;
+    font-weight: bold;
+    font-size: x-large;
+    left: 30px;
+    top: 20px;
+    color: black;
+}
+
+.sta-legend_statistiques {
+    position: absolute;
+    left: 440px;
+    top: 15px;
+    width: 550px;
+    height: 60px;
+    color: black;
+}
+
+.sta-N-2 {
+    position: absolute;
+    left: 30px;
+    top: 10px;
+}
+
+.sta-lbN-2 {
+    position: absolute;
+    left: 60px;
+    top: 11px;
+    z-index: 5;
+}
+
+.sta-N-1 {
+    position: absolute;
+    left: 160px;
+    top: 10px;
+}
+
+.sta-lbN-1 {
+    position: absolute;
+    left: 190px;
+    top: 11px;
+    z-index: 5;
+}
+
+.sta-N {
+    position: absolute;
+    left: 290px;
+    top: 10px;
+}
+
+.sta-lbN {
+    position: absolute;
+    left: 320px;
+    top: 11px;
+    z-index: 5;
+}
+
+.sta-datedu {
+    position: absolute;
+    left: 180px;
+    top: 10px;
+}
+
+.sta-label_datedu {
+    position: absolute;
+    left: 80px;
+    top: 10px;
+    z-index: 5;
+}
+
+.sta-dateau {
+    position: absolute;
+    left: 365px;
+    top: 10px;
+}
+
+.sta-label_dateau {
+    position: absolute;
+    left: 345px;
+    top: 10px;
+}
+
+textarea {
+    position: absolute;
+    left: 30px;
+    top: 110px;
+    width: 980px;
+    height: 450px;
+    color: black;
+    resize: none;
+    background-color: antiquewhite;
+}
+
+.sta-close {
+    position: absolute;
+    width: 100px;
+    height: 40px;
+    left: 30px;
+    top: 570px;
+    color: white;
+    background: #286da8;
+}

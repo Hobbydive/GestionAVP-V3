@@ -1,0 +1,244 @@
+.cadrebiplace {
+  position: absolute;
+  padding: 20px;
+  border: 1px #027dcf solid;
+  border-radius: 10px;
+  /* background-color: #5F9EA0; */
+  width: 690px;
+  min-width: 690px;
+  height: 360px;
+  display: block;
+  background-color: #549ac9; 
+  top: 150px;
+  left: 20px;
+  z-index: 1;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.TabloPassagers {
+  position: absolute;
+  left: 90px;
+  top: 44px;
+  width: 250px;
+  height: 160px;
+  border: black 1px solid;
+  background-color: rgb(255, 255, 255);
+  z-index: 30;
+  overflow: scroll;
+  cursor: pointer;
+  z-index: 50;
+}
+
+.textpassager {
+  position: absolute;
+  /* left: 95px; */
+  top: 45px;
+  color: black;
+  z-index: 30;
+}
+.textpassager:hover {
+  background-color: lightgray;
+  width: 240px;
+ 
+}
+
+.labelpassager {
+  position: absolute;
+  left: 25px;
+  top: 23px;
+  color: black;
+}
+
+.tbpassager {
+  position: absolute;
+  left: 90px;
+  top: 20px;
+  width: 250px;
+}
+
+.bip-listepassagers {
+  position: absolute;
+  left: 90px;
+  top: 50px;
+  color: black;
+  z-index: 10;
+}
+
+.labellicence {
+  position: absolute;
+  left: 425px;
+  top: 23px;
+  color: black;
+}
+
+.tblicence {
+  position: absolute;
+  left: 490px;
+  top: 20px;
+  width: 150px;
+}
+
+.labelpilote {
+  position: absolute;
+  left: 25px;
+  top: 55px;
+  color: black;
+}
+
+.cbopilote {
+  position: absolute;
+  left: 90px;
+  top: 55px;
+  width: 257px;
+}
+
+.labelvoile {
+  position: absolute;
+  left: 425px;
+  top: 75px;
+  color: black;
+}
+
+.cbovoile {
+  position: absolute;
+  left: 490px;
+  top: 75px;
+  width: 200px;
+}
+
+.labelmeteo {
+  position: absolute;
+  left: 425px;
+  top: 115px;
+  color: black;
+}
+
+.cbometeo {
+  position: absolute;
+  left: 490px;
+  top: 115px;
+  width: 200px;
+}
+
+.labeldatebi {
+  position: absolute;
+  left: 25px;
+  top: 92px;
+  color: black;
+}
+
+.tbdate {
+  position: absolute;
+  left: 90px;
+  top: 92px;
+  width: 200px;
+}
+
+.labellieux {
+  position: absolute;
+  left: 25px;
+  top: 132px;
+  color: black;
+}
+
+.cbolieux {
+  position: absolute;
+  left: 90px;
+  top: 132px;
+  width: 257px;
+}
+
+.labeltype {
+  position: absolute;
+  left: 25px;
+  top: 172px;
+  color: black;
+}
+
+.rddecouverte {
+  position: absolute;
+  left: 155px;
+  top: 172px;
+  color: black;
+}
+
+.leftlbdec {
+  position: absolute;
+  left: 180px;
+}
+
+.rdpeda {
+  position: absolute;
+  left: 355px;
+  top: 172px;
+  color: black;
+}
+
+.leftlbpeda {
+  position: absolute;
+  left: 380px;
+}
+
+.rdqbi {
+  position: absolute;
+  left: 555px;
+  top: 172px;
+  color: black;
+}
+
+.leftlbqbi {
+  position: absolute;
+  left: 580px;
+}
+
+.labelmontant {
+  position: absolute;
+  left: 25px;
+  top: 242px;
+  color: black;
+}
+
+.tbmontant {
+  position: absolute;
+  left: 120px;
+  top: 242px;
+  width: 100px;
+}
+
+.labelduree {
+  position: absolute;
+  left: 330px;
+  top: 242px;
+  color: black;
+}
+
+.tbduree {
+  position: absolute;
+  left: 490px;
+  top: 242px;
+  width: 100px;
+}
+
+.btnajout {
+  position: absolute;
+  top: 350px;
+  left: 25px;
+}
+
+.btnmodif {
+  position: absolute;
+  top: 350px;
+  left: 135px;
+}
+
+.btndelete {
+  position: absolute;
+  top: 350px;
+  left: 245px;
+}
+
+.btnclose {
+  position: absolute;
+  top: 350px;
+  left: 610px;
+}

@@ -1,0 +1,239 @@
+.form-container {
+  position: absolute;
+  padding: 20px;
+  border: 1px black solid;
+  border-radius: 10px;
+  /* background-color: #5F9EA0; */
+  width: 850px;
+  min-width: 850px;
+  height: 450px;
+  display: block;
+  background-color: #549ac9; 
+  top: 0px;
+  left: 0px;
+  z-index: 30;
+  /* display:none; */
+}
+
+.body {
+  height: 450px;
+  width: 850px;
+}
+
+.TabloEleve {
+  position: absolute;
+  top: 100px;
+  left: 20px;
+  height: 620px;
+  width: 690px;
+  border: 1px solid black;
+  background-color: rgb(228, 218, 218);
+  overflow: scroll;
+}
+
+.labelnomeleve {
+  position: absolute;
+  left: 20px;
+  top: 30px;
+  font-size: 19px;
+  font-weight: bold;
+  color: black;
+}
+
+.labelnolicence {
+  position: absolute;
+  left: 20px;
+  top: 110px;
+  color: black;
+}
+
+.inputnolicence {
+  position: absolute;
+  top: 110px;
+  left: 220px;
+}
+
+.labeldatedebut {
+  position: absolute;
+  left: 20px;
+  top: 160px;
+  color: black;
+}
+
+.inputdatedebut {
+  position: absolute;
+  top: 160px;
+  left: 220px;
+}
+
+.labelniveauactuel {
+  position: absolute;
+  left: 20px;
+  top: 210px;
+  color: black;
+}
+
+.inputniveauactuel {
+  position: absolute;
+  top: 210px;
+  left: 220px;
+}
+
+.labelniveauvise {
+  position: absolute;
+  left: 20px;
+  top: 260px;
+  color: black;
+}
+
+.inputniveauvise {
+  position: absolute;
+  top: 260px;
+  left: 220px;
+}
+
+.chkdateobtention {
+  position: absolute;
+  left: 120px;
+  top: 310px;
+  color: black;
+}
+
+.inputdateobtention {
+  position: absolute;
+  left: 220px;
+  top: 310px;
+  color: black;
+}
+
+.labeldateobtention {
+  position: absolute;
+  left: 20px;
+  top: 310px;
+  color: black;
+}
+
+.labelabandon {
+  position: absolute;
+  left: 20px;
+  top: 360px;
+  color: black;
+}
+
+.chkabandon {
+  position: absolute;
+  left: 215px;
+  top: 360px;
+  color: black;
+}
+
+.labelnbvols {
+  position: absolute;
+  left: 540px;
+  top: 30px;
+  font-size: 19px;
+  font-weight: bold;
+  color: black;
+}
+
+.TabloVolsEleve {
+  position: absolute;
+  top: 100px;
+  left: 540px;
+  height: 300px;
+  width: 330px;
+  border: 1px solid black;
+  background-color: rgb(228, 218, 218);
+  overflow: scroll;
+}
+
+.Entdatevol {
+  position: absolute;
+  color: white;
+  left: 540px;
+  top: 10px;
+  width: 200px;
+  height: 10px;
+  border: 1px black solid;
+  padding: 10px;
+  background-color: #0564a3;
+  margin-top: 60px;
+  z-index: 15;
+}
+
+.Entnbvols {
+  position: absolute;
+  color: white;
+  left: 761px;
+  top: 10px;
+  width: 60px;
+  height: 10px;
+  border: 1px black solid;
+  padding: 10px;
+  background-color: #0564a3;
+  margin-top: 60px;
+  z-index: 15;
+}
+
+.Enttype {
+  position: absolute; 
+  color: white;
+  left: 841px;
+  top: 10px;
+  width: 9px;
+  height: 10px;
+  border: 1px black solid;
+  padding: 10px;
+  background-color: #0564a3;
+  margin-top: 60px;
+  z-index: 5;
+}
+
+.btnValiderEtape {
+  position: absolute;
+  left: 20px;
+  top: 400px;
+  width: 200px;
+}
+
+.btnValider {
+  position: absolute;
+  left: 20px;
+  top: 440px;
+  width: 200px;
+}
+
+.btnAnnuler {
+  position: absolute;
+  left: 260px;
+  top: 440px;
+  width: 100px;
+}
+
+.btnclose {
+  position: absolute;
+  left: 770px;
+  top: 440px;
+  width: 100px;
+}
+
+.elnbvols {
+  position: absolute;
+  background-color: white;
+  left: 220px;
+  /* top: 40px; */
+  width: 60px;
+  height: 10px;
+  border: 1px black solid;
+  padding: 10px;
+}
+
+.eldatevols {
+  position: absolute;
+  background-color: white;
+  left: 0px;
+  width: 199px;
+  height: 10px;
+  border: 1px black solid;
+  padding: 10px; 
+}

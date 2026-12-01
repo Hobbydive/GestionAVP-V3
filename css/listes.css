@@ -1,0 +1,238 @@
+.lis-fic-cadre {
+    position: absolute;
+    padding: 20px;
+    border: 1px #027dcf solid;
+    border-radius: 10px;
+    width: 600px;
+    min-width: 570px;
+    height: 650px;
+    display: block;
+    background-color: #549ac9;
+    top: 120px;
+    left: 20px;
+    z-index: 1;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.lis-legend_licences {
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    width: 160px;
+    height: 170px;
+    color: black;
+}
+
+.lis-rdtous {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+
+.lis-label_tous {
+    position: absolute;
+    color: black;
+    top: 11px;
+    left: 50px;
+}
+
+.lis-rdloisir {
+    position: absolute;
+    top: 40px;
+    left: 20px;
+}
+
+.lis-label_loisir {
+    position: absolute;
+    color: black;
+    top: 41px;
+    left: 50px;
+}
+
+.lis-rdclub {
+    position: absolute;
+    top: 70px;
+    left: 20px;
+}
+
+.lis-label_club {
+    position: absolute;
+    color: black;
+    top: 71px;
+    left: 50px;
+}
+
+.lis-rdannuelle {
+    position: absolute;
+    top: 100px;
+    left: 20px;
+}
+
+.lis-label_annuelle {
+    position: absolute;
+    color: black;
+    top: 101px;
+    left: 50px;
+}
+
+.lis-rdan_club {
+    position: absolute;
+    top: 130px;
+    left: 20px;
+}
+
+.lis-label_an_club {
+    position: absolute;
+    color: black;
+    top: 131px;
+    left: 50px;
+}
+
+.lis-legend_annees {
+    position: absolute;
+    left: 220px;
+    top: 15px;
+    width: 160px;
+    height: 170px;
+    color: black;
+}
+
+.lis-rdtoutes {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+
+.lis-label_toutes {
+    position: absolute;
+    color: black;
+    top: 11px;
+    left: 50px;
+}
+
+.lis-rdannee {
+    position: absolute;
+    top: 40px;
+    left: 20px;
+}
+
+.lis-label_annee {
+    position: absolute;
+    color: black;
+    top: 41px;
+    left: 50px;
+}
+
+.lis-rdannee-1 {
+    position: absolute;
+    top: 70px;
+    left: 20px;
+}
+
+.lis-label_annee-1 {
+    position: absolute;
+    color: black;
+    top: 71px;
+    left: 50px;
+}
+
+.lis-Tablolistes {
+    position: absolute;
+    top: 235px;
+    left: 13px;
+    height: 320px;
+    width: 610px;
+    border: 1px solid black;
+    background-color: rgb(228, 218, 218);
+    overflow-y: auto;
+    /* overflow: scroll; */
+  }
+
+.lis-Entlnom {
+    position: fixed; 
+    color: white;
+    left: 34px;
+    top: 333px;
+    width: 249px;
+    height: 20px;
+    border: 1px black solid;
+    background-color: #0564a3;
+    z-index: 5;
+}
+
+.lis-Entl2 {
+    position: fixed; 
+    color: white;
+    left: 286px;
+    top: 333px;
+    width: 150px;
+    height: 20px;
+    border: 1px black solid;
+    background-color: #0564a3;
+    z-index: 5;
+}
+
+.lis-Entl3 {
+    position: fixed; 
+    color: white;
+    left: 439px;
+    top: 333px;
+    width: 203px;
+    height: 20px;
+    border: 1px black solid;
+    background-color: #0564a3;
+    z-index: 5;
+}
+
+.lic-btnclose {
+    position: absolute;
+    top: 700px;
+    left: 40px;
+    z-index: 10;
+}
+
+.lis-ligne {
+    color: black;
+}
+
+.lis-ligne:hover {
+    cursor: pointer;
+} 
+
+.lis-Member {
+    z-index: 5;
+}
+
+.lis-licence {
+    z-index: 5;
+}
+
+.lis-qualif {
+    z-index: 5;
+}
+
+table tbody tr:hover td,
+table tbody tr:hover th {
+  background-color: #1e90ff;
+  color: #fff;
+}
+
+.lis-nbdefiches {
+    position: absolute;
+    left: 420px;
+    top: 35px;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+
+.lis-tabloclic {
+    position: absolute;
+    top: 235px;
+    left: 13px;
+    height: 170px;
+    width: 610px;
+    border: 1px solid black;
+    background-color: rgb(228, 218, 218);
+    overflow-y: auto;
+    /* overflow: scroll; */
+  }

@@ -1,0 +1,46 @@
+****************************************************************************************
+Création de la table d'authentification dans la base Mysql :
+
+CREATE TABLE users (
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    email VARCHAR(255) NOT NULL,
+    password_hash VARCHAR(255) NOT NULL,
+    actif TINYINT(1) NOT NULL DEFAULT 1,
+
+    PRIMARY KEY (id),
+    UNIQUE KEY unique_email (email)
+
+) ENGINE=InnoDB
+  DEFAULT CHARSET=utf8mb4
+  COLLATE=utf8mb4_unicode_ci;
+
+****************************************************************************************
+  Entrée des données :
+
+  $email = 'admin@example.com';
+
+$password = 'MonMotDePasse123';
+
+$password_hash = password_hash(
+    $password,
+    PASSWORD_DEFAULT
+);
+
+$sql = "
+    INSERT INTO users (email, password_hash, actif)
+    VALUES (:email, :password_hash, 1)
+";
+
+$stmt = $bdd->prepare($sql);
+
+$stmt->execute([
+    'email'         => $email,
+    'password_hash' => $password_hash
+]);
+
+****************************************************************************************
+Vérification du mot de passe lors de la connexion :
+
+if ($user && password_verify($password, $user['password_hash'])) {
+    // Authentification réussie
+}

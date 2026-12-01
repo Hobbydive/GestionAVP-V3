@@ -1,0 +1,29 @@
+    .ind-photo {
+    position: absolute;
+    border: 2px solid blue ;
+    width: 100px;
+    height: 120px;
+    top: 35px;
+    left: 580px;
+    z-index: 25;
+  }
+
+  .ind-photo:hover {
+    cursor: pointer;
+  }
+
+    .ind-cadre {
+        position: absolute;
+        padding: 20px;
+        border: 1px black solid;
+        border-radius: 10px;
+      
+        width: 700px;
+        min-width: 570px;
+        height: 660px;
+        display: block;
+        background-color: #549ac9; 
+        top: 50px;
+        left: 20px;
+        z-index: 1;
+  }

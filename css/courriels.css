@@ -1,0 +1,106 @@
+.cou-Cadre {
+    position: absolute;
+    padding: 20px;
+    border: 1px #027dcf solid;
+    border-radius: 10px;
+    width: 700px;
+    height: 570px;
+    display: block;
+    background-color: #549ac9;
+    top: 120px;
+    left: 60px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.cou-titre {
+    position: absolute;
+    font-weight: bold;
+    font-size: x-large;
+    left: 30px;
+    top: 20px;
+    color: black;
+}
+
+.cou-legend_emails {
+    position: absolute;
+    left: 340px;
+    top: 15px;
+    width: 330px;
+    height: 90px;
+    color: black;
+}
+
+.cou-nb-courriels {
+    position: absolute;
+    left: 20px;
+    top: 50px;
+}
+
+.cou-unpaquet {
+    position: absolute;
+    left: 25px;
+    top: 230px;
+}
+
+.cou-label-unpaquet {
+    position: absolute;
+    left: 55px;
+    top: 231px;
+    color: black;
+}
+
+/* .cou-tous {} */
+
+/* .cou-label_tous {} */
+
+/* .cou-annuel {} */
+
+/* .cou-label_annuel {} */
+
+/* .cou-label_club {} */
+
+.cou-label_separateur {
+    position: absolute;
+    top: 150px;
+    left: 30px;
+    color: black;
+}
+
+.cou-separateur {
+    position: absolute;
+    top: 150px;
+    left: 210px;
+    width: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.cou-label-paquets {
+    position: absolute;
+    top: 191px;
+    left: 90px;
+    color: black;
+}
+
+.cou-paquets {
+    position: absolute;
+    top: 190px;
+    left: 30px;
+    width: 55px;
+}
+
+.cou-btncopie {
+    position: absolute;
+    top: 140px;
+    left: 400px;
+    width: 295px;
+    height: 70px;
+}
+
+.cou-btnclose {
+    position: absolute;
+    top: 560px;
+    left: 35px;
+    /* width: 295px; */
+    /* height: 70px; */
+}

@@ -1,0 +1,108 @@
+
+.profil-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+    box-sizing: border-box;
+}
+
+.profil-panel {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.96);
+    background-color: #549ac9;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    box-sizing: border-box;
+}
+
+.profil-panel h2 {
+    text-align: center;
+    margin: 0 0 10px;
+    color: #333;
+}
+
+.profil-intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.profil-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.profil-field label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.profil-field input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.profil-field input:focus {
+    outline: none;
+    border-color: #4477aa;
+    box-shadow: 0 0 4px rgba(68, 119, 170, 0.3);
+}
+
+.profil-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+#profil-btnsave {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    background: #4477aa;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#profil-btnsave:hover {
+    background: #335d88;
+}
+
+.profil-message {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.profil-message.succes {
+    background: #d9f0df;
+    color: #226638;
+}
+
+.profil-message.erreur {
+    background: #f8dddd;
+    color: #8b2424;
+}
+
+@media (max-width: 600px) {
+
+    .profil-panel {
+        padding: 20px;
+    }
+
+    .profil-field input {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,134 @@
+
+/* @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap'); */
+/* @import url('https://fonts.googleapis.com/css?family=Playwrite AU QLD'); */
+
+.listmembers_body {
+    /* font-family: 'Kaushan Script', cursive; */
+    background-color: #85B5D5;
+    background-image: url("../images/AVP.gif");
+    background-position: top;
+    background-repeat: no-repeat;
+  }
+
+  .cadre {
+        position: absolute;
+        padding: 20px;
+        border: 1px #027dcf solid;
+        border-radius: 10px;
+        /* background-color: #5F9EA0; */
+        width: 470px;
+        min-width: 470px;
+        height: 395px;
+        display: block;
+        background-color: #549ac9; 
+        top: 120px;
+        left: 20px;
+        z-index: 1;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  }
+
+  .cadre-intérieur {
+    display: flex;
+  }
+
+  .titre {
+    /* font-family: 'Kaushan Script', cursive; */
+    /* font-family: 'Playwrite AU QLD';font-size: 22px;  */
+    font-size: 16px;
+    /* font-size: 1.5rem; */
+    color: black;
+    position:relative;
+    left:  15px;
+  }
+
+  .textbox {
+    position: absolute;
+    left: 200px;
+    width: 270px;
+    min-width: 240px;
+  }
+
+  .Entprenom {
+    position: absolute;
+    color: white;
+    left: 199px;
+    top: 119px;
+    width: 90px;
+    height: 10px;
+    border-bottom: 1px black solid;
+    border-top: 1px black solid;
+    border-left: 1px black solid;
+    padding: 10px;
+    background-color: #0564a3;
+    margin-top: 60px;
+    text-align: left;
+    z-index: 5;
+  }
+
+  .Entnom {
+    position: absolute;
+    background-color: white;
+    left: 291px;
+    top: 119px;
+    width: 165px;
+    height: 10px;
+    border-top: 1px black solid;
+    border-bottom: 1px black solid;
+    border-right: 1px black solid;
+    padding: 10px;
+    background-color: #0564a3;
+    margin-top: 60px;
+    z-index: 5;
+  }
+
+  .pos1bt {
+    position: absolute;
+    width: 75px;
+    height: 25px;;
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 0px 2px 0 white, 2px 4px 6px #eee;
+    /* top: 650px; */
+    left: 70px;
+  }
+
+  .button {
+    position: absolute;
+    width: 75px;
+    height: 25px;;
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 0px 2px 0 white, 2px 4px 6px #eee;
+    top: 385px;
+    left: 40px;
+  }
+
+  .TabloSearch {
+    position: absolute;
+    top: 210px;
+    left: 199px;
+    height: 200px;
+    width: 276px;
+    border: 1px solid black;
+    /* overflow-y: scroll; */
+    /* scroll-snap-type: y mandatory;  */
+    background-color: rgb(228, 218, 218);
+    overflow: scroll;
+    
+    /* left: 20px; */
+  }
+
+  .chklignesearch {
+    /* position: absolute; */
+    /* left: 2px; */
+    /* width: 22px; */
+    /* height: 22px; */
+    /* background-color:#0564a3; */
+    color: rgb(2, 0, 0);
+    z-index: 6;
+  }
+
+  .chklignesearch:hover {
+    cursor: zoom-in;
+    background-color:#0564a3;
+  }

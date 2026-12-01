@@ -1,0 +1,94 @@
+/* Fond de la popup */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    padding: 15px;
+}
+
+/* Affichage */
+.popup-overlay.active {
+    display: flex;
+}
+
+/* Fenêtre */
+.popup-container {
+    position: relative;
+
+    display: inline-block;
+
+    width: fit-content;
+    height: fit-content;
+
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+    border: none;
+
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.popup-frame {
+    display: block;
+
+    padding: 0;
+    margin: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    border-radius: 12px;
+}
+
+/* Bouton fermer */
+.popup-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    z-index: 10;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #dc3545;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 99999;
+
+    padding: 15px;
+}
+
+.popup-overlay.active {
+    display: flex;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .popup-container {
+        width: 100%;
+        height: 95vh;
+        border-radius: 8px;
+    }
+}
